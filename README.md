@@ -1,28 +1,26 @@
-<h1 align="center">Hi 👋, I'm Franciane Póvoa</h1>
-<h3 align="center">I live in Norway and work with Web Development.</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:DD0031,100:7B2FF7&text=Franciane%20P%C3%B3voa&fontColor=ffffff&fontSize=50&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Medical%20Physicist&descAlignY=58&descSize=18" width="100%" alt="Franciane Póvoa" />
 
-- 👨‍💻 All of my projects are available at [https://franciane.povoa.no/](https://franciane.povoa.no/)
-
-- 💬 Ask me about **JavaScript, React.js, Next.js and Node.js**
-
-- 📫 How to reach me **franciane@povoa.no**
-
-- ⚡ Fun fact **I'm a Medical physics ☢️ and Brazilian 🇧🇷**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/francianepovoa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="francianepovoa" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/francianerpova" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="francianerpova" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=800&color=B1306A&center=true&vCenter=true&width=600&lines=Angular+%C2%B7+React+%C2%B7+Next.js+%C2%B7+Node.js;TypeScript+from+UI+to+API;Based+in+Norway+%F0%9F%87%B3%F0%9F%87%B4+%C2%B7+From+Brazil+%F0%9F%87%A7%F0%9F%87%B7" alt="Typing intro" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
+I'm a **Software Engineer** and **Medical Physicist** based in Norway. I design and build web applications end to end, from component architecture and state management to APIs and data. My scientific background shapes how I work: rigorous, data-driven and well documented.
 
-<p align="left"> 
- <a href="https://babeljs.io/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> 
- <a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a>
- <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://graphql.org" target="_blank"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-3.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p>
- 
+### 💡 What I do
+- **Front-end architecture** with Angular (RxJS, standalone components, signals) and React / Next.js
+- **TypeScript everywhere**, with strong typing from UI to API
+- **Back-end and APIs** with Node.js and Express, SQL and NoSQL databases
+- **Testing and quality**: unit and integration tests, CI pipelines, clean and maintainable code
+- **UI and UX**: responsive, accessible interfaces built from Figma designs
 
-<p><img align="left" width="400" height="350" src="https://github-readme-stats.vercel.app/api/top-langs?username=francianepovoa&show_icons=true&locale=en&layout=compact" alt="francianepovoa" /></p>
+### 🛠️ Tech stack
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=angular,ts,js,react,nextjs,html,css,sass,tailwind&perline=9" alt="Front-end" /><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,sqlite,firebase&perline=9" alt="Back-end" /><br/>
+  <img src="https://skillicons.dev/icons?i=jest,vitest,git,github,githubactions,docker,vercel,figma,vscode&perline=9" alt="Tools" />
+</p>
 
-<p><img align="center"  width="400" height="350"src="https://github-readme-streak-stats.herokuapp.com/?user=francianepovoa&" alt="francianepovoa" /></p>
+### 📫 Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Franciane%20P%C3%B3voa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/francianerpova)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:DD0031,100:7B2FF7&section=footer" width="100%" alt="" />
